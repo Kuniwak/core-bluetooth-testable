@@ -1,23 +1,24 @@
 {
+  "originHash" : "f01bcb4e6a0aa6c0147470374384cc71438ed84185339bb38a9e09be44490ce7",
   "pins" : [
     {
       "identity" : "mirrordiffkit",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kuniwak/MirrorDiffKit.git",
       "state" : {
-        "revision" : "6d721f86bbc91621b382f5a6a5a2ebd135c256e5",
-        "version" : "6.0.0"
+        "revision" : "550c9930fc9345ec1e59c15abdf28089487144ac",
+        "version" : "6.1.0"
       }
     },
     {
       "identity" : "swift-logger",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Kuniwak/swift-logger",
+      "location" : "https://github.com/Kuniwak/swift-logger.git",
       "state" : {
-        "revision" : "109a9f7a47b40d8d82afa8a692472217c4da55a1",
-        "version" : "2.0.0"
+        "revision" : "8698cefb8ffd66ee704436927dd24a411616af3a",
+        "version" : "3.0.0"
       }
     }
   ],
-  "version" : 2
+  "version" : 3
 }
