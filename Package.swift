@@ -49,8 +49,11 @@ let package = Package(
                 "MirrorDiffKit",
             ],
             swiftSettings: SwiftSetting.allCases
-        )
-    ]
+        ),
+    ],
+    // NOTE: CoreBluetooth has no Sendable annotations, so the protocols here cannot be Sendable either.
+    //       In the Swift 6 language mode, every client that passes them across tasks would get warnings.
+    swiftLanguageModes: [.v5]
 )
 
 extension SwiftSetting {
